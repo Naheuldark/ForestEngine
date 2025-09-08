@@ -1,0 +1,6 @@
+#ifndef FORESTENGINE_LIBRARY_H
+#define FORESTENGINE_LIBRARY_H
+
+void hello();
+
+#endif // FORESTENGINE_LIBRARY_H
